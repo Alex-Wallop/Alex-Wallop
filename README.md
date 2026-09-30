@@ -18,7 +18,7 @@
 
 | Category | Skills |
 | :--- | :--- |
-| **Languages** | Python, SQL, JavaScript, PHP, C# |
+| **Languages** | Python, Java, JavaScript, SQL, PHP, C# |
 | **Frontend** | React, React Native, HTML5 |
 | **Backend & Data** | Node.js, MySQL |
 | **Tools & Cloud** | Git, Expo, Microsoft 365, AWS |
